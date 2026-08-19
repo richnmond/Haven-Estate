@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern real estate agency helping you find quality homes and investment properties.">
+  <title>Haven Estate — Find Your Next Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo" aria-label="Haven Estate home">
+        <span class="logo-mark">H</span>
+        <span>HAVEN<span>ESTATE</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#top">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#properties" class="nav-cta">View Properties</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">FIND A PLACE TO CALL HOME</p>
+        <h1>Find a home that<br><em>feels like yours.</em></h1>
+        <p class="hero-text">Discover carefully selected homes and investment properties in some of the most desirable locations.</p>
+
+        <form class="search-panel" id="searchForm">
+          <div class="search-field">
+            <label for="locationFilter">Location</label>
+            <select id="locationFilter">
+              <option value="all">All locations</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="typeFilter">Property type</label>
+            <select id="typeFilter">
+              <option value="all">All property types</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="priceFilter">Budget</label>
+            <select id="priceFilter">
+              <option value="all">Any budget</option>
+              <option value="0-50000000">Under ₦50M</option>
+              <option value="50000000-100000000">₦50M – ₦100M</option>
+              <option value="100000000-200000000">₦100M – ₦200M</option>
+              <option value="200000000-9999999999">₦200M+</option>
+            </select>
+          </div>
+          <button class="search-btn" type="submit">Search Properties <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section properties-section" id="properties">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OUR PROPERTIES</p>
+            <h2>Featured properties</h2>
+          </div>
+          <p class="section-copy">Explore our collection of available homes, apartments and investment opportunities.</p>
+        </div>
+
+        <div class="property-grid" id="propertyGrid"></div>
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-icon">⌂</div>
+          <h3>No properties found</h3>
+          <p>Try changing your search filters.</p>
+          <button class="btn btn-dark" id="clearFilters">Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-images">
+          <div class="about-image about-image-main">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Modern luxury living room">
+          </div>
+          <div class="about-image about-image-small">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=85" alt="Modern home interior">
+          </div>
+          <div class="experience-badge"><strong>10+</strong><span>Years of<br>experience</span></div>
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">ABOUT HAVEN ESTATE</p>
+          <h2>Property decisions made <em>simple.</em></h2>
+          <p>We help individuals, families and investors find properties that match their lifestyle, goals and budget. From your first viewing to closing, our team is here to make the process clear and stress-free.</p>
+          <p>Our listings are carefully selected with a focus on quality, location and long-term value.</p>
+          <a href="#contact" class="btn btn-dark">Talk to an agent <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="center-heading">
+          <p class="eyebrow">WHY CHOOSE US</p>
+          <h2>A better way to find property.</h2>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon">⌂</div>
+            <h3>Quality listings</h3>
+            <p>We focus on well-selected properties in locations with strong lifestyle and investment potential.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">✓</div>
+            <h3>Trusted guidance</h3>
+            <p>Get straightforward support from property search through viewing, negotiation and closing.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">◆</div>
+            <h3>Local expertise</h3>
+            <p>Our knowledge of local markets helps you make more confident property decisions.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">↗</div>
+            <h3>Long-term value</h3>
+            <p>We help you look beyond the property itself and consider location, potential and future value.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-box">
+        <div>
+          <p class="eyebrow light">READY TO MOVE?</p>
+          <h2>Let's find your next address.</h2>
+          <p>Tell us what you're looking for and we'll help you find the right property.</p>
+        </div>
+        <a href="#contact" class="btn btn-light">Contact an agent <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Let's talk about<br><em>your next move.</em></h2>
+          <p class="contact-intro">Have a property in mind or need help finding one? Reach out to our team.</p>
+
+          <div class="contact-list">
+            <a href="tel:+234 7059831230" class="contact-item">
+              <span class="contact-icon">☎</span>
+              <span><small>Call us</small><strong>+234 7059831230</strong></span>
+            </a>
+            <a href="mailto:hello@havenestate.com" class="contact-item">
+              <span class="contact-icon">✉</span>
+              <span><small>Email</small><strong>hello@havenestate.com</strong></span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-icon">⌖</span>
+              <span><small>Visit us</small><strong>12 Admiralty Way, Lekki Phase 1, Lagos</strong></span>
+            </div>
+          </div>
+
+          <a class="whatsapp-link" href="https://wa.me/2347059831230" target="_blank" rel="noopener">Chat with us on WhatsApp <span>↗</span></a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Send us a message</h3>
+          <label>
+            Full name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email address
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Phone number
+            <input type="tel" name="phone" placeholder="+234..." required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell us what property you're looking for..." required></textarea>
+          </label>
+          <button class="btn btn-dark full" type="submit">Send enquiry <span>→</span></button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div>
+        <a href="#top" class="logo logo-footer">
+          <span class="logo-mark">H</span>
+          <span>HAVEN<span>ESTATE</span></span>
+        </a>
+        <p>Helping you find properties worth coming home to.</p>
+      </div>
+      <div class="footer-links">
+        <div><strong>Explore</strong><a href="#properties">Properties</a><a href="#about">About us</a><a href="#why-us">Why us</a></div>
+        <div><strong>Contact</strong><a href="tel:+2347059831230">Call us</a><a href="mailto:hello@havenestate.com">Email</a><a href="https://wa.me/2347059831230" target="_blank" rel="noopener">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Haven Estate. All rights reserved.</span>
+      <span>Real estate made simple.</span>
+    </div>
+  </footer>
+
+  <div class="modal hidden" id="propertyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close property details">×</button>
+      <div class="modal-image-wrap"><img id="modalImage" src="" alt=""></div>
+      <div class="modal-body">
+        <p class="eyebrow" id="modalType"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-location" id="modalLocation"></p>
+        <div class="modal-price" id="modalPrice"></div>
+        <div class="modal-specs" id="modalSpecs"></div>
+        <p id="modalDescription"></p>
+        <a id="modalWhatsApp" class="btn btn-dark full" href="#" target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
