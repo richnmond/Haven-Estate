@@ -96,7 +96,7 @@ const modalSpecs = document.getElementById("modalSpecs");
 const modalDescription = document.getElementById("modalDescription");
 const modalWhatsApp = document.getElementById("modalWhatsApp");
 
-function formatPrice(price) {
+function formatPrice(price) {  
   return `₦${new Intl.NumberFormat("en-NG").format(price)}`;
 }
 
